@@ -1,0 +1,20 @@
+p {
+
+    color: darkgreen;
+    background-color: aliceblue;
+}
+body {background-color: antiquewhite;
+}
+/* yukarıdaki özellikleri body i düzenliyor */
+h1 { color: aliceblue;
+background-color: darkolivegreen;text-align: center;
+
+}
+img {width: 40% ;
+    height:auto;
+    border:solid 5px cornflowerblue;
+    display:block;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius:  25%;
+}
